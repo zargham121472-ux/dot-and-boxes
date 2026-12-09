@@ -1,0 +1,6 @@
+# Copy to release-signing.properties in this folder and fill in.
+# Values must match your .keystore (from your Android developer).
+
+storePassword=dotsandboxes
+keyPassword=dotsandboxes
+keyAlias=dotsandboxes-key
